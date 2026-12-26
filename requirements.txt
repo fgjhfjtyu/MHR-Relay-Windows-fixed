@@ -1,0 +1,5 @@
+cryptography==42.0.8
+h2>=4.1,<5
+certifi
+# 1.0.7 has no CPython 3.11 Windows wheel and can force a local C++ build.
+brotli>=1.1,<2
